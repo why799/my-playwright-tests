@@ -1,0 +1,15 @@
+{
+    "aiProvider": "zhipu",
+    "model": "glm-4.7",
+    "endpoint": "https://open.bigmodel.cn/api/paas/v4/chat/completions",
+    "resultEndpoint": "https://open.bigmodel.cn/api/paas/v4/tasks",
+    "apiKey": "af9fac9f62ad4f26a8a24041f0b7e9a3.61rvsYq1e9yD2XAC",
+    "promptTemplate": "你是一个 Playwright 专家，请生成百度搜索测试的 POM 代码：\n要求：\n- 创建 tests/pages/{pageName}.ts（含 goto/search/getFirstResultTitle 方法）\n- 创建 tests/{testName}.spec.ts（调用 POM + 断言）\n- 选择器：{selectors}\n- 用 page.waitForLoadState('networkidle')\n- 严格 TypeScript 语法\n- 只输出代码，无解释\n\n输出格式：\n```typescript\n// tests/pages/{pageName}.ts\n...\n```\n```typescript\n// tests/{testName}.spec.ts\n...\n```",
+    "temperature": 0.1,
+    "timeout": 120000,
+    "pollInterval": 3000, 
+    "maxRetries": 20,
+    "synchronize":"https://open.bigmodel.cn/api/paas/v4/chat/completions"
+  }
+  
+

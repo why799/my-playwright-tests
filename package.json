@@ -2,17 +2,25 @@
   "name": "e2e-test",
   "version": "1.0.0",
   "main": "index.js",
+  "type": "module",
   "scripts": {},
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "一个做剧作家练习的项目",
   "devDependencies": {
     "@playwright/test": "^1.56.0",
     "@types/node": "^24.7.1",
     "playwright": "^1.56.0"
   },
   "dependencies": {
-    "@playwright/mcp": "^0.0.42"
+    "@octokit/rest": "^22.0.1",
+    "@playwright/mcp": "^0.0.42",
+    "axios": "^1.13.5",
+    "dotenv": "^17.3.1",
+    "openai": "^6.21.0"
+  },
+  "directories": {
+    "test": "tests"
   }
 }
